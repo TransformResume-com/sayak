@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/sayak?ref=github)
 
-![Sayak template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fc2a-4efa-72b8-bc13-11aff02d38b2/1796439668735.webp)
+![Sayak](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fc2a-4efa-72b8-bc13-11aff02d38b2/1796439668735.webp)
 
 [Download the sample PDF](sayak.pdf)
 
